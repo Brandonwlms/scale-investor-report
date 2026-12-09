@@ -130,7 +130,7 @@ function drawLatest(r){
   const el=document.createElement('div');el.className='latest';
   el.innerHTML=`<div class="cover" data-open><span class="tag">LATEST</span><div class="ph">LOADING COVER…</div></div>
    <div><div class="eyebrow">Current Edition${sub?' · '+esc(sub):''}</div><h2>${esc(r.title)}</h2>
-   <p>The latest Smoky Mountain Investor Report, read it right here, page by page, or download the PDF to keep.</p>
+   <p>Read the newest issue right here, page by page, or download the PDF to keep.</p>
    <div class="btns"><button class="btn gold" data-open>Read the Report</button><a class="btn ghost" href="${r.url}" download>Download PDF</a></div></div>`;
   el.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>openViewer(r));
   app.appendChild(el);renderCover(r,el.querySelector('.cover'));
