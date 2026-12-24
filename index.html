@@ -49,17 +49,6 @@ h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;color:va
 .vbar .t small{font:500 11px Inter;letter-spacing:.18em;color:var(--gold);text-transform:uppercase;margin-right:10px}
 .ib{background:none;border:1px solid rgba(255,255,255,.18);color:#fff;border-radius:3px;height:36px;min-width:36px;padding:0 12px;cursor:pointer;font:600 12px Inter;letter-spacing:.06em;display:inline-flex;align-items:center;gap:6px;text-decoration:none}
 .ib:hover{border-color:var(--gold);color:var(--gold)}
-.stage{flex:1;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;touch-action:pan-y}
-.stage canvas{max-width:calc(100% - 120px);max-height:calc(100% - 30px);box-shadow:0 20px 60px rgba(0,0,0,.5);background:#fff}
-.nav{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;background:rgba(16,31,51,.85);border:1px solid rgba(201,168,97,.5);color:var(--gold);font-size:22px;cursor:pointer;display:flex;align-items:center;justify-content:center}
-.nav:disabled{opacity:.25;cursor:default}
-.prev{left:16px}.next{right:16px}
-.vfoot{display:flex;align-items:center;justify-content:center;gap:16px;padding:10px;color:#c9d1db;font:500 13px Inter}
-.prog{width:200px;height:3px;background:rgba(255,255,255,.12);border-radius:2px;overflow:hidden}
-.prog i{display:block;height:100%;background:var(--gold);width:0;transition:width .2s}
-.spin{position:absolute;color:var(--gold);font:500 13px Inter;letter-spacing:.14em}
-@media(max-width:720px){.latest{flex-direction:column;padding:18px}.latest .cover{flex:none;width:100%}.latest h2{font-size:28px}
-
 /* teaser gate */
 .gate{position:absolute;inset:0;display:none;align-items:center;justify-content:center;padding:24px;
  background:linear-gradient(180deg,rgba(16,31,51,.72) 0%,rgba(11,22,38,.97) 38%,#0b1626 100%);z-index:6}
@@ -75,6 +64,16 @@ h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;color:va
  border-radius:3px;font:600 13px Inter;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
 .gate .fine{margin-top:16px;font:400 12px Inter;color:#8e9bab}
 @media(max-width:720px){.gate h3{font-size:24px}}
+.stage{flex:1;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;touch-action:pan-y}
+.stage canvas{max-width:calc(100% - 120px);max-height:calc(100% - 30px);box-shadow:0 20px 60px rgba(0,0,0,.5);background:#fff}
+.nav{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;background:rgba(16,31,51,.85);border:1px solid rgba(201,168,97,.5);color:var(--gold);font-size:22px;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.nav:disabled{opacity:.25;cursor:default}
+.prev{left:16px}.next{right:16px}
+.vfoot{display:flex;align-items:center;justify-content:center;gap:16px;padding:10px;color:#c9d1db;font:500 13px Inter}
+.prog{width:200px;height:3px;background:rgba(255,255,255,.12);border-radius:2px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--gold);width:0;transition:width .2s}
+.spin{position:absolute;color:var(--gold);font:500 13px Inter;letter-spacing:.14em}
+@media(max-width:720px){.latest{flex-direction:column;padding:18px}.latest .cover{flex:none;width:100%}.latest h2{font-size:28px}
 .stage canvas{max-width:calc(100% - 16px)}.nav{width:38px;height:38px;font-size:18px;top:auto;bottom:10px;transform:none}.vbar .hide-m{display:none}}
 </style>
 </head>
